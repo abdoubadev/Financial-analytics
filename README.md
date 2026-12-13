@@ -76,6 +76,10 @@ Les 15 tests unitaires couvrent les cinq indicateurs financiers, les résultats 
 
 Le code inclut des requêtes SQL paramétrées, une validation Pydantic, des paramètres de connexion externalisés, des origines CORS locales et une gestion des erreurs API. Ces mesures ne constituent pas à elles seules une validation de sécurité complète. Ce projet de démonstration est destiné à un usage local, et non à une exposition publique en production.
 
+## Projet complémentaire
+
+[Finance Lab](https://github.com/abdoubadev/finance-lab) illustre un autre volet de mon parcours : l'audit et la sécurisation d'une API financière en environnement de formation.
+
 ## Auteur
 
 Abdou BA — Télécommunications, développement Python, automatisation des tests et cybersécurité.
