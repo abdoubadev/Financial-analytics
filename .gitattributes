@@ -1,0 +1,5 @@
+# Statistiques GitHub : langages de programmation uniquement.
+# Les fichiers de présentation HTML/CSS restent versionnés et fonctionnels.
+frontend/**/*.html -linguist-detectable
+frontend/**/*.css -linguist-detectable
+*.py linguist-detectable
