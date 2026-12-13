@@ -19,6 +19,8 @@ Application pédagogique de gestion et d'analyse financière, avec un backend **
 | Interface | HTML, CSS, JavaScript, Bootstrap |
 | Qualité logicielle | unittest, tests de valeurs limites, journal des tests |
 
+> Les statistiques de langages GitHub sont centrées sur le code de programmation (Python et JavaScript). Les fichiers HTML et CSS de présentation restent disponibles dans le dépôt, mais ne sont pas comptabilisés dans cette barre.
+
 ## Organisation du projet
 
 | Fichier ou dossier | Rôle |
