@@ -1,4 +1,4 @@
-# Client financier Python — Financia
+# Client financier Python
 
 Application pédagogique de gestion et d'analyse financière, avec un backend **Python / FastAPI**, une base **MariaDB** et une interface web.
 
